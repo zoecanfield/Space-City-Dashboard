@@ -1,6 +1,6 @@
 # Space City Dashboard 🌌🚀
 
-> **🛰️ Live Mission Control Demo:** [Launch Space City Dashboard](https://github.io)
+> **🛰️ Live Mission Control Demo:** [Launch Space City Dashboard](https://zoecanfield.github.io/Space-City-Dashboard/)
 
 **Space City Dashboard** is a sleek, responsive web application that fetches and displays live cosmic data directly from NASA's Astronomy Picture of the Day (APOD) infrastructure. The application features a custom dark space theme inspired by NASA and the Houston Astros.
 
